@@ -5,6 +5,7 @@ import { ChevronLeft, ChevronRight, Home, Package, Truck, MapPin, Phone, Message
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
+import { DownloadPptx } from "@/components/download-pptx"
 
 const slides = [
   // Slide 0 - Capa
@@ -218,10 +219,11 @@ export default function Presentation() {
             {slides[currentSlide].section}
           </Badge>
         </div>
-        <div className="flex items-center gap-2 text-white/70">
+        <div className="flex items-center gap-4 text-white/70">
           <span className="text-sm font-medium">
             {currentSlide + 1} / {slides.length}
           </span>
+          <DownloadPptx />
         </div>
       </header>
 
